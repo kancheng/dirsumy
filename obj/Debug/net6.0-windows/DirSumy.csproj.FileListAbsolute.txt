@@ -1,0 +1,14 @@
+C:\Users\Foxconn\Downloads\dirsumy\bin\Debug\net6.0-windows\DirSumy.exe
+C:\Users\Foxconn\Downloads\dirsumy\bin\Debug\net6.0-windows\DirSumy.deps.json
+C:\Users\Foxconn\Downloads\dirsumy\bin\Debug\net6.0-windows\DirSumy.runtimeconfig.json
+C:\Users\Foxconn\Downloads\dirsumy\bin\Debug\net6.0-windows\DirSumy.dll
+C:\Users\Foxconn\Downloads\dirsumy\bin\Debug\net6.0-windows\DirSumy.pdb
+C:\Users\Foxconn\Downloads\dirsumy\obj\Debug\net6.0-windows\DirSumy.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Foxconn\Downloads\dirsumy\obj\Debug\net6.0-windows\DirSumy.AssemblyInfoInputs.cache
+C:\Users\Foxconn\Downloads\dirsumy\obj\Debug\net6.0-windows\DirSumy.AssemblyInfo.cs
+C:\Users\Foxconn\Downloads\dirsumy\obj\Debug\net6.0-windows\DirSumy.csproj.CoreCompileInputs.cache
+C:\Users\Foxconn\Downloads\dirsumy\obj\Debug\net6.0-windows\DirSumy.dll
+C:\Users\Foxconn\Downloads\dirsumy\obj\Debug\net6.0-windows\refint\DirSumy.dll
+C:\Users\Foxconn\Downloads\dirsumy\obj\Debug\net6.0-windows\DirSumy.pdb
+C:\Users\Foxconn\Downloads\dirsumy\obj\Debug\net6.0-windows\DirSumy.genruntimeconfig.cache
+C:\Users\Foxconn\Downloads\dirsumy\obj\Debug\net6.0-windows\ref\DirSumy.dll
